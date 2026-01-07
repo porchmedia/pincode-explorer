@@ -1,0 +1,5 @@
+{
+  "name": "Pincode Matrix Explorer",
+  "description": "A polished, interactive tool to generate pincode patterns and filter existing postal data using a multi-digit matrix selector.",
+  "requestFramePermissions": []
+}
